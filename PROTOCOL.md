@@ -34,6 +34,14 @@
 
 ## Кодирование / Encoding
 
+### Lite 2.0 · CC1101 TX FIFO
+
+**RU** — При кварце 26 МГц скорость составляет около 4004,48 бит/с. Каждый бит кодируется четырьмя тактами OOK, 0 → 1000, 1 → 1110. После 56 бит идёт один высокий такт и 27 низких. Два кадра по 252 такта занимают 63 байта. Буфер передаётся дважды без преамбулы, синхрослова, CRC и перемешивания. Настройка частоты 433,92 МГц сохраняет поправку FSCTRL0 = 35 из исходной библиотеки.
+
+**EN** — At 26 MHz the rate is about 4004.48 bps. Encode 0 as 1000 and 1 as 1110 in OOK. Append one high tick and 27 low ticks after the 56 bits. Two 252-tick frames fit in 63 bytes. Send the buffer twice without preamble, sync word, CRC or whitening. The nominal 433.92 MHz setting retains the original FSCTRL0 = 35 correction.
+
+### Lite 1.0 · Full
+
 CC1101 · 433.92 MHz · asynchronous ASK/OOK · ESP32 RMT 1 MHz · 0 dBm setting.
 
 | Элемент / Symbol | HIGH, µs | LOW, µs |
