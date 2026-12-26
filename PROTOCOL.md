@@ -2,9 +2,9 @@
 
 [Русский](README.md) · [English](README.en.md) · [CSV](commands.csv)
 
-**RU** — Каждая строка показывает первый пакет для кнопки. В CSV все 26 вариантов, включая дополнительные образцы нагрева. Поле B3 выделено для поиска. Передавайте все семь байтов, включая ведущие нули. Экран и кнопка указаны в первом столбце. STOP также доступен по удержанию A.
+**RU** — Номера экранов и кнопки в таблице и CSV относятся к полной версии. [Управление Lite](README.md) использует восемь тех же пакетов. Каждая строка показывает первый пакет для кнопки. В CSV все 26 вариантов, включая дополнительные образцы нагрева. Поле B3 выделено для поиска. Передавайте все семь байтов, включая ведущие нули. Экран и кнопка указаны в первом столбце. STOP также доступен по удержанию A.
 
-**EN** — Each row shows the first frame for an action. The CSV contains all 26 variants, including extra heating samples. B3 identifies the action in these captures. Send all seven bytes, preserving leading zeros. The first column gives the page and button. Holding A also sends STOP.
+**EN** — Screen and key identifiers here and in the CSV refer to the full sketch. [Lite controls](README.en.md) reuse eight of the same frames. Each row shows the first frame for an action. The CSV contains all 26 variants, including extra heating samples. B3 identifies the action in these captures. Send all seven bytes, preserving leading zeros. The first column gives the page and button. Holding A also sends STOP.
 
 | UI | Функция | Action | C++ | B3 | HEX · 56 bit | Status |
 |---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@
 | 10B | Профиль 2 | Profile 2 | `USER2` | `A4` | `4A51A40ECCCC26` | inferred |
 
 - **tested** — оба смыва проверены на устройстве в версии 0.1 / both flushes worked on the appliance with v0.1.
-- **captured** — есть запись штатного пульта, работа при передаче ещё не проверена / recorded from the original remote, replay pending.
+- **captured** — есть запись штатного пульта, отдельная проверка этой команды в полной версии не подтверждена / recorded from the original remote, individual replay in the full sketch unconfirmed.
 - **inferred** — пакет записан, назначение определено по порядку нажатий / captured frame, label inferred from the press sequence.
 
 ## Кодирование / Encoding
